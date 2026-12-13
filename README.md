@@ -39,17 +39,28 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| | |
+|kimss07| https://juntaebang882.github.io/web-final/pages/kimss07/index.html|
+|03hyunseok04-crypto|https://juntaebang882.github.io/web-final/pages/03hyunseok04-crypto/index.html|
+|chob334-cpu|https://juntaebang882.github.io/web-final/pages/chob334-cpu/index.html|
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| | | |
+|chob334-cpu|자리요|https://juntaebang882.github.io/web-final/pages/chob334-cpu/index.html|
+|03hyunseok04-crypto|일석이조|https://juntaebang882.github.io/web-final/pages/03hyunseok04-crypto/index.html|
+|kimss07|자전거위치 찾기| https://juntaebang882.github.io/web-final/pages/kimss07/index.html|
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
+  - 전국 단위로 검색하니까 결과가 뜨는 데 시간이 너무 오래 걸린다는 피드백을 받음.
+  - 지역 칸을 지웠을 때 전국 전체가 검색되면서 원하는 대전 식당을 찾기가 번거롭다는 의견이 있었음.
+  - 글자 입력할 때마다 검색이 계속 실행돼서 화면이 끊기거나 기다리는 느낌이 든다는 얘기가 나옴.
 - 고친 것 1개 :
+  - 검색 대상을 대전 중심으로 좁히고(지역을 비워도 대전 기준으로 처리하고 구·동만 입력해도 대전과 이어지게 맞춤) 글자 입력할 때마다 불필요하게 호출하던 방식을 정리해서 대전 식당 검색이 빠르게 되도록 수정함.
 
 ## 생성형 AI 사용 내역 (없으면 "없음")
 - 2026-12-08, 식별자(`juntaebang882`) 마이그레이션 및 대전 모범음식점(`FOOD_KEY`) + Leaflet 플러스원 연동 코드 반영, `config.js`, `keys.js`, `index.html`, `board.js`, `detail.js`, `pages/juntaebang882/*`, `README.md` 업데이트, 채택
+- `pages/juntaebang882/app.js`의 행정안전부 일반음식점 API 호출 및 TM5174 → WGS84 좌표 변환 로직 검토, 대전 지역 중심 검색 최적화 방향 정리 및 수정 코드 반영, 채택
+- 동료 페이지(`pages.html` 계열) HTML 구조 정리 및 `config.js`의 `PAGES` 기반 목록 렌더링 구성 확인, 채택
+- PowerShell에서 `git` 명령어 미인식 문제와 VS Code–GitHub 연동·`git pull` 이후 커밋/푸시 흐름 해결 방법 안내 참고, 채택

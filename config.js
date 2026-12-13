@@ -5,6 +5,6 @@ const CONFIG = {
   PAGES: [
     { id: "kimss07", name: "자전거 위치 찾기" } ,
     { id: "03hyunseok04-crypto", name: "일석이조" },
-    { id: "ktw6678", name: "스파이더맨 시네마 보드" }
+    { id: "chob334-cpu", name: "자리요" }
   ]
 };
